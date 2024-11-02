@@ -1,4 +1,4 @@
-Current UML diagram:
+Current UML diagram:\n
 (only public methods are presented)
 
 
